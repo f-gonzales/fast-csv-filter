@@ -1,0 +1,13 @@
+# f-gonzales local ignores (3f7b17)
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+dist/
+build/
+*.egg-info/
+.venv/
+*.log
+coverage.xml
+.ruff_cache/
+.coverage
